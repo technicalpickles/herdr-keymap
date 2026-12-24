@@ -1,7 +1,5 @@
 # Popup Placement Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
-
 **Goal:** Switch the keymap palette from `placement = "overlay"` (full-screen
 takeover) to `placement = "popup"` (floating, leaves surrounding panes
 visible), on a new `technicalpickles` branch, without touching the
@@ -27,7 +25,7 @@ parsing, `@inquirer/prompts`.
 - `version` bumps to `"0.7.0"`.
 - Popup size: `width = "80%"`, `height = 20` (fixed row count, not a
   percentage — see design doc for rationale).
-- Design doc: `docs/superpowers/specs/2026-08-02-popup-placement-design.md`
+- Design doc: `docs/design/2026-08-02-popup-placement-design.md`
   (approved via crit with no comments).
 
 ---
